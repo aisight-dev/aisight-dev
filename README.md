@@ -1,10 +1,10 @@
 # Hi, I'm Yury 👋
 
-**Software engineer specialising in system design and efficient, secure software delivery.**
+**Software engineer who treats system design as the most important part of development.**
 
-I build every solution on a foundation of careful system design, shaped around the problem
-the client actually needs solved. Security leads every architectural decision, followed by
-performance and efficiency, and then speed of delivery.
+Every solution I build starts with a design shaped around the problem the client actually
+needs solved, and every design is held to four principles: security, efficiency,
+scalability for future growth, and fast delivery.
 
 I am always looking for better ways to deliver. That began with building on and extending
 open source, and has grown into AI orchestration, which now lets me ship more robust and
