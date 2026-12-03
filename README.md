@@ -10,7 +10,8 @@ I am always looking for faster, more efficient ways to deliver, and I make a poi
 getting stuck in old paradigms or outdated tools. I recognised the potential of AI in software
 development early and have focused on it since 2022. That depth of experience in AI
 orchestration now lets me deliver sophisticated, enterprise-grade solutions on my own, taking
-them from design through build, server setup, deployment, and ongoing upkeep and maintenance. Below is a selection of
+them from design through build, server setup, deployment, and
+maintenance, keeping the servers running smoothly in production. Below is a selection of
 that work.
 
 ---
