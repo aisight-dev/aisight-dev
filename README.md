@@ -6,9 +6,12 @@ Every solution I build starts with a design shaped around the problem the client
 needs solved, and every design is held to four principles: security, efficiency,
 scalability for future growth, and fast delivery.
 
-I am always looking for better ways to deliver. That began with building on and extending
-open source, and has grown into AI orchestration, which now lets me ship more robust and
-secure solutions in a fraction of the time. Below is a selection of that work.
+I am always looking for faster, more efficient ways to deliver, and I make a point of not
+getting stuck in old paradigms or outdated tools. I recognised the potential of AI in software
+development early and have focused on it since 2022. That depth of experience in AI
+orchestration now lets me deliver sophisticated, enterprise-grade solutions on my own, taking
+them from design through build, deployment and ongoing maintenance. Below is a selection of
+that work.
 
 ---
 
