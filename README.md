@@ -1,13 +1,14 @@
 # Hi, I'm Yury 👋
 
-**Technical lead who builds production software by directing AI agents.**
+**Solutions architect and technical lead. I deliver software that works, runs efficiently and is secure.**
 
-I decide what gets built, how it should behave when things go wrong, and where the security
-boundaries are. Claude agents write most of the code, under rules, hooks and review agents I
-designed. I read the diffs, make the product and security calls, and own what ships.
+Clients care about outcomes, not methods, so I look for the fastest, simplest and most
+reliable route to a working solution. I design the architecture myself, up front, then go
+straight to implementation, using whatever gets it there best: open source foundations,
+AI models and coding agents, automation, or plain hand-written code.
 
-I think that is how serious software will be built from here on, and I would rather show
-how I do it than hide it.
+Security, privacy and maintainability are part of the design from the start, not a later
+phase. Below is what that looks like in practice.
 
 ---
 
@@ -46,7 +47,7 @@ The decisions and trade-offs behind the big features:
 - [AI assistant safety](design/ai-assistant-safety.md): prompt injection measured against real models, and an architecture that assumes it succeeds
 - [How I lead AI agents](design/ai-agent-workflow.md): maps, enforced hooks, specialist review agents, spec-first plans and audits
 
-## 🤖 How I work with agents
+## 🤖 How I use AI agents (one tool among many)
 
 - **A map for every repo.** `CLAUDE.md` / `AGENTS.md` say what to read before each kind of task, and list the gotchas no index will tell you.
 - **Hooks that enforce, not advise.** Agents cannot write to lockfiles, `.env` files or build output, cannot use broad `git add`, and formatters run on every edit.
@@ -62,4 +63,4 @@ GitHub Actions · Ollama and OpenAI-compatible LLM serving · Claude Code
 
 ## 📫 Contact
 
-<!-- Add whichever you want public: LinkedIn, email, website -->
+📧 [yuryyuran@gmail.com](mailto:yuryyuran@gmail.com)
