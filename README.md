@@ -1,18 +1,14 @@
 # Hi, I'm Yury 👋
 
-**Software engineer focused on system design: secure first, efficient second, fast to deliver third.**
+**Software engineer specialising in system design and efficient, secure software delivery.**
 
-Most of my time goes into system design. I design each solution myself, around the client's
-actual problem, and weigh every decision in a fixed order of priority:
+I build every solution on a foundation of careful system design, shaped around the problem
+the client actually needs solved. Security leads every architectural decision, followed by
+performance and efficiency, and then speed of delivery.
 
-1. **Security.** It is the foundation, designed in from the start, never added later.
-2. **Efficiency.** Systems that run lean and stay simple to operate and maintain.
-3. **Delivery time.** The fastest route to a working solution, once the first two are met.
-
-I always look for the most efficient way to deliver. For years that meant building on open
-source and adapting it by hand. Once I saw what AI could do, I made AI orchestration my main
-skill: directing models and coding agents so I can deliver better, more secure solutions in
-less time. Below is what that looks like in practice.
+I am always looking for better ways to deliver. That began with building on and extending
+open source, and has grown into AI orchestration, which now lets me ship more robust and
+secure solutions in a fraction of the time. Below is a selection of that work.
 
 ---
 
