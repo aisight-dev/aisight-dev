@@ -1,14 +1,18 @@
 # Hi, I'm Yury 👋
 
-**Solutions architect and technical lead. I deliver software that works, runs efficiently and is secure.**
+**Software engineer focused on system design: secure first, efficient second, fast to deliver third.**
 
-Clients care about outcomes, not methods, so I look for the fastest, simplest and most
-reliable route to a working solution. I design the architecture myself, up front, then go
-straight to implementation, using whatever gets it there best: open source foundations,
-AI models and coding agents, automation, or plain hand-written code.
+Most of my time goes into system design. I design each solution myself, around the client's
+actual problem, and weigh every decision in a fixed order of priority:
 
-Security, privacy and maintainability are part of the design from the start, not a later
-phase. Below is what that looks like in practice.
+1. **Security.** It is the foundation, designed in from the start, never added later.
+2. **Efficiency.** Systems that run lean and stay simple to operate and maintain.
+3. **Delivery time.** The fastest route to a working solution, once the first two are met.
+
+I always look for the most efficient way to deliver. For years that meant building on open
+source and adapting it by hand. Once I saw what AI could do, I made AI orchestration my main
+skill: directing models and coding agents so I can deliver better, more secure solutions in
+less time. Below is what that looks like in practice.
 
 ---
 
